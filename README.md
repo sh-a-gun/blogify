@@ -68,9 +68,6 @@ http://localhost:5000
 * DELETE `/api/v1/blogs/:id`
 * POST `/api/v1/blogs/comment/:blogId`
 
-## API Documentation
-
-Postman Collection / Swagger documentation included in the repository.
 
 ## Scalability Note
 
